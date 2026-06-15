@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+*.whl
+*.mp4
+videoprueba/
+.DS_Store
+Thumbs.db
+desktop.ini
